@@ -1,0 +1,6 @@
+{
+  "name": "PGTPQ",
+  "description": "Aplikasi Akademik Pendidikan Guru Taman Pendidikan Al-Qur'an (PGTPQ) dengan database Mahasiswa, Nilai, Rekap Absen, sinkronisasi Google Sheets, dan 3 Role (Admin, Mahasiswa/Dosen, Alumni/Tamu).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
